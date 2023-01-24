@@ -1,0 +1,9 @@
+[Satta](http://matka.sattamatka.wiki/) Matka is a game that requires an appropriate strategy. It is a full-fledged lottery game that commenced in the 1950s after India’s Independence. From then, it is still active in a few parts of India. It involves risks and can only be won if you draw correct numbers.
+The game evolved tremendously and was begun playing by numerous people online. Today, the game is entirely based on the selection and betting of random numbers. One of the Interesting Facts about Satta Matka is that the game was played by people who bet on the opening and closing rate of cotton imported from the New York Cotton Exchange to the Bombay Cotton Exchange.
+This guide will provide you with the strategies people use and even can be used to play Satta Matka.
+# How Was Satta Matka Played?
+Before learning about the strategies you can use to play this gambling game, it is significant to know the way it is played.
+As we said, Satta Matka originated in the 1950s when people used to bet on the opening and closing rates of cotton that was transmitted to Bombay Cotton Exchange from New York Cotton Exchange through teleprinters.
+However, the practice got dismissed by the New York Cotton Exchange in 1961. It made gamblers and punters look for alternative ways to keep their Satta Matka business alive. The business reached its peak in the 1980s and 1990s, and from then, it is still played by many people.
+The game involves numbers from 0-9 given on the online gambling website or written on a piece of paper. These numbers are kept on an earthen pot, which is also known as Matka. A chit is drawn from the Matka, and whatever number is written on that chit is declared a winner.
+With changes in time, the method of playing this game also changed. But, the name “Matka” remained unchanged. Today, people have to draw three numbers from a pack of cards. When anyone wins the lottery, he is called “the Matka King.”
