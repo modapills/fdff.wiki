@@ -10,6 +10,7 @@ Businesses often have a lot of inventory, and tracking it all can be difficult w
 # [Equipment Loan Calculator ](https://simplifyingcalculation.com/smallbusiness/business-equipment)
 
 If you need new equipment for your business but don’t have the cash on hand to buy it outright, then getting a loan might be the best option for you. A business equipment loan calculator can help you figure out exactly how much money you need and what kind of payments are required for monthly repayment. This calculator will also give you an estimate as to when the loan will be paid off so that you know when it’s time to start making new investments in the future.  
+![](https://i.ibb.co/stQCstG/ggg-jpg.png)
 # Commercial Loan Calculator  	   	    	    	    	       	   	   	   	
 Commercial loans are quite common these days, especially if your business needs larger sums of money than what would typically be obtained through traditional loans or other forms of financing like credit cards or angel investors. A commercial loan calculator can give businesses an idea of what their total payments will be over the course of their repayment period so they can plan accordingly and make sure that they are able to cover all costs associated with taking out a commercial loan.  
 # Business Loan Calculator 
